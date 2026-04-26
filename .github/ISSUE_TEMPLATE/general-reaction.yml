@@ -1,0 +1,25 @@
+name: General reaction
+description: Questions, reactions, or things that didn't land
+labels: ["general"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Which part of the book
+      placeholder: "e.g. Part Three — BOLT framework, or general"
+    validations:
+      required: false
+  - type: textarea
+    id: reaction
+    attributes:
+      label: Your reaction or question
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Your role
+      description: Optional — helps the author understand the audience
+      placeholder: "e.g. CoE lead, enterprise architect, CIO, student"
+    validations:
+      required: false

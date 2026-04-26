@@ -1,0 +1,38 @@
+name: Technical accuracy
+description: Something has changed or is technically incorrect
+labels: ["technical"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic or feature area
+      placeholder: "e.g. Managed environments, DLP policy, Copilot Studio licensing"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current statement in the book
+      description: Quote the relevant text
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What has changed or is inaccurate
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source or reference
+      description: Microsoft docs URL or release notes (optional)
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Microsoft product version if relevant
+      placeholder: "e.g. Power Platform 2026 Wave 1"
+    validations:
+      required: false

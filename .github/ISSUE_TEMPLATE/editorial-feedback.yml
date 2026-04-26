@@ -1,0 +1,33 @@
+name: Editorial feedback
+description: Wording, clarity, or structure suggestions
+labels: ["editorial"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Chapter or section
+      description: Where in the book does this apply?
+      placeholder: "e.g. Chapter 5 — Stewardship, page 84"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: What did you expect to find or understand?
+    validations:
+      required: true
+  - type: textarea
+    id: found
+    attributes:
+      label: What you found
+      description: What did you actually find? Quote the relevant passage if helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: Optional — how would you improve it?
+    validations:
+      required: false
