@@ -2,7 +2,9 @@
 
 **Kunal Murarka · Cherry Press · 2026**
 
-Published templates, quick reference cards, companion guides, and decision tools for readers of *Power Platform at Scale: The Operating Model for Governing, Building, and Scaling Enterprise Platforms*.
+Downloadable templates, companion guides, and decision tools for readers of *Power Platform at Scale: The Operating Model for Governing, Building, and Scaling Enterprise Platforms*.
+
+**Companion site:** [kunalmurarka.com/books/power-platform-at-scale](https://kunalmurarka.com/books/power-platform-at-scale)
 
 ## The four frameworks
 
@@ -32,7 +34,7 @@ SHIELD defines six pillars of security governance: Sight (identity and access), 
 | Decision guides | Environment tier, DLP policy, framework selection | Coming soon |
 | Maturity scorecard | SCALE-OPS self-assessment across all eight dimensions | Coming soon |
 | SHIELD checklist | Pre-production security review | Coming soon |
-| Quick reference cards | One-page summaries of all four frameworks | Coming soon |
+| Framework reference | One-page summaries of all four frameworks | [kunalmurarka.com](https://kunalmurarka.com/books/power-platform-at-scale/frameworks/) |
 | Small team playbook | Lightweight governance without a dedicated CoE | Coming soon |
 | Where do I start? | Maturity assessment and first priorities guide | Coming soon |
 
@@ -48,9 +50,7 @@ We welcome feedback from readers. Use the GitHub Issues tab to submit:
 
 *Power Platform at Scale* gives enterprise governance boards, Centre of Enablement teams, and platform administrators a structured operating model for Microsoft Power Platform. Four frameworks — SCALE-OPS, BOLT, DIALOGUE, and SHIELD — address the full lifecycle of platform governance, from stewardship and delivery to solution design and security.
 
-The book is published by Cherry Press (2026, ISBN 979-8-950260-00-1). Visit the companion website for extended guides, downloadable templates, and the latest updates.
-
-<!-- Buy link to be added when available -->
+The book is published by Cherry Press (2026, ISBN 979-8-950260-00-1). Visit [kunalmurarka.com/books/power-platform-at-scale](https://kunalmurarka.com/books/power-platform-at-scale) for extended guides, downloadable templates, and the latest updates.
 
 ## Updates
 
